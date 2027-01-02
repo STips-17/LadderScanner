@@ -1,45 +1,45 @@
 {
-  "date": "2027-01-01",
-  "updated": "2027-01-01 01:24",
+  "date": "2027-01-02",
+  "updated": "2027-01-02 01:35",
   "sims": 10000,
   "matches": [
     {
-      "match": "Leeds vs Everton",
+      "match": "Arsenal vs Ipswich",
       "team_season": {
         "home": {
-          "n": 8,
+          "n": 12,
           "for": {
-            "sh": 14.25,
-            "foulsC": 10.5,
-            "foulsD": 11.62,
-            "tackles": 17.75,
-            "cards": 1.62,
-            "possession": 51.75
+            "sh": 16.58,
+            "foulsC": 11.08,
+            "foulsD": 12.67,
+            "tackles": 12.83,
+            "cards": 1.5,
+            "possession": 56.08
           },
           "against": {
-            "sh": 10.0,
-            "foulsC": 11.62,
-            "foulsD": 10.5,
-            "tackles": 16.38,
-            "cards": 2.5
+            "sh": 11.0,
+            "foulsC": 12.67,
+            "foulsD": 11.08,
+            "tackles": 13.58,
+            "cards": 2.58
           }
         },
         "away": {
-          "n": 11,
+          "n": 9,
           "for": {
-            "sh": 13.55,
-            "foulsC": 9.0,
-            "foulsD": 10.91,
-            "tackles": 15.73,
-            "cards": 1.82,
-            "possession": 50.09
+            "sh": 10.44,
+            "foulsC": 12.89,
+            "foulsD": 9.22,
+            "tackles": 15.22,
+            "cards": 2.56,
+            "possession": 44.56
           },
           "against": {
-            "sh": 14.45,
-            "foulsC": 10.91,
-            "foulsD": 9.0,
-            "tackles": 16.27,
-            "cards": 1.64
+            "sh": 18.56,
+            "foulsC": 9.22,
+            "foulsD": 12.89,
+            "tackles": 18.44,
+            "cards": 1.78
           }
         }
       },
@@ -49,23 +49,39 @@
       "ref_mult": "1.0x",
       "totals": {
         "home": {
-          "Shots": 1.8,
+          "Shots": 4.6,
           "Fouls": 0,
-          "Fouls Won": 1.4,
-          "Tackles": 1.3,
+          "Fouls Won": 1.1,
+          "Tackles": 1.5,
           "Cards": 0
         },
         "away": {
           "Shots": 0,
-          "Fouls": 2.3,
-          "Fouls Won": 4.2,
-          "Tackles": 7.1,
+          "Fouls": 1.2,
+          "Fouls Won": 0,
+          "Tackles": 0,
           "Cards": 0
         }
       },
       "players": [
         {
-          "name": "Joe Rodon",
+          "name": "Chuba Akpom",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 2.22,
+              "p1": 79.7,
+              "p2": 55.8,
+              "p3": 35.5
+            }
+          }
+        },
+        {
+          "name": "Gabriel",
           "side": "away",
           "pos": "",
           "xi": "FootyMetrics",
@@ -73,430 +89,244 @@
           "opp_mult": "1.0x",
           "stats": {
             "Fouls": {
-              "avg": 0.86,
-              "p1": 52.5,
-              "p2": 21.5,
-              "p3": 7.7
-            },
+              "avg": 1.15,
+              "p1": 61.5,
+              "p2": 30.9,
+              "p3": 13.6
+            }
+          }
+        },
+        {
+          "name": "Dara O'Shea",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
             "Tackles": {
-              "avg": 1.41,
+              "avg": 1.47,
+              "p1": 69.1,
+              "p2": 39.2,
+              "p3": 20.6
+            }
+          }
+        },
+        {
+          "name": "Jack Clarke",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.28,
+              "p1": 64.3,
+              "p2": 34.2,
+              "p3": 16.5
+            }
+          }
+        },
+        {
+          "name": "Leif Davis",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.09,
+              "p1": 59.5,
+              "p2": 29.2,
+              "p3": 12.3
+            }
+          }
+        },
+        {
+          "name": "Daizen Maeda",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.1,
+              "p1": 60.5,
+              "p2": 29.1,
+              "p3": 12.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Brentford vs Crystal Palace",
+      "team_season": {
+        "home": {
+          "n": 9,
+          "for": {
+            "sh": 14.67,
+            "foulsC": 11.33,
+            "foulsD": 11.33,
+            "tackles": 12.67,
+            "cards": 1.78,
+            "possession": 47.78
+          },
+          "against": {
+            "sh": 14.22,
+            "foulsC": 11.33,
+            "foulsD": 11.33,
+            "tackles": 16.44,
+            "cards": 2.0
+          }
+        },
+        "away": {
+          "n": 13,
+          "for": {
+            "sh": 8.31,
+            "foulsC": 11.69,
+            "foulsD": 9.0,
+            "tackles": 19.23,
+            "cards": 2.08,
+            "possession": 41.77
+          },
+          "against": {
+            "sh": 16.69,
+            "foulsC": 9.0,
+            "foulsD": 11.69,
+            "tackles": 14.31,
+            "cards": 1.23
+          }
+        }
+      },
+      "league": "Premier League",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 0,
+          "Fouls": 3.7,
+          "Fouls Won": 0,
+          "Tackles": 0.9,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 0.9,
+          "Fouls Won": 2.5,
+          "Tackles": 4.4,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Will Hughes",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.13,
+              "p1": 60.0,
+              "p2": 30.1,
+              "p3": 13.4
+            }
+          }
+        },
+        {
+          "name": "Vitaly Janelt",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.01,
+              "p1": 56.9,
+              "p2": 26.3,
+              "p3": 10.8
+            }
+          }
+        },
+        {
+          "name": "Adam Wharton",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.4,
               "p1": 67.0,
-              "p2": 37.5,
+              "p2": 37.8,
               "p3": 19.4
             }
           }
         },
         {
-          "name": "Tarkowski",
+          "name": "Kevin Schade",
           "side": "home",
           "pos": "",
-          "xi": "Both",
+          "xi": "FootyMetrics",
           "opp": "",
           "opp_mult": "1.0x",
           "stats": {
-            "Fouls Won": {
-              "avg": 1.39,
+            "Fouls": {
+              "avg": 1.38,
               "p1": 66.8,
-              "p2": 37.4,
-              "p3": 19.1
-            }
-          }
-        },
-        {
-          "name": "Grealish",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.77,
-              "p1": 74.2,
-              "p2": 47.0,
-              "p3": 26.8
-            }
-          }
-        },
-        {
-          "name": "Ampadu",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls Won": {
-              "avg": 1.04,
-              "p1": 57.8,
-              "p2": 27.2,
-              "p3": 11.4
+              "p2": 36.7,
+              "p3": 18.4
             },
             "Tackles": {
-              "avg": 2.43,
-              "p1": 81.9,
-              "p2": 59.2,
-              "p3": 39.4
+              "avg": 0.94,
+              "p1": 54.7,
+              "p2": 24.4,
+              "p3": 9.5
             }
           }
         },
         {
-          "name": "Bogle",
+          "name": "Dwight Mcneil",
           "side": "away",
           "pos": "",
-          "xi": "Both",
+          "xi": "FootyMetrics",
           "opp": "",
           "opp_mult": "1.0x",
           "stats": {
-            "Fouls Won": {
-              "avg": 1.33,
-              "p1": 65.8,
+            "Tackles": {
+              "avg": 2.21,
+              "p1": 79.0,
+              "p2": 54.9,
+              "p3": 35.2
+            }
+          }
+        },
+        {
+          "name": "Michael Kayode",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.34,
+              "p1": 66.7,
               "p2": 36.0,
               "p3": 17.6
             }
           }
         },
         {
-          "name": "Longstaff",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls Won": {
-              "avg": 0.88,
-              "p1": 53.1,
-              "p2": 22.3,
-              "p3": 8.1
-            },
-            "Tackles": {
-              "avg": 2.29,
-              "p1": 80.4,
-              "p2": 56.9,
-              "p3": 36.5
-            }
-          }
-        },
-        {
-          "name": "Dominic Calvert Lewin",
-          "side": "away",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls": {
-              "avg": 1.43,
-              "p1": 67.2,
-              "p2": 38.2,
-              "p3": 19.6
-            }
-          }
-        },
-        {
-          "name": "O'Brien",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Tackles": {
-              "avg": 1.27,
-              "p1": 64.5,
-              "p2": 33.9,
-              "p3": 16.1
-            }
-          }
-        },
-        {
-          "name": "Elvedi",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Tackles": {
-              "avg": 1.01,
-              "p1": 57.1,
-              "p2": 26.4,
-              "p3": 11.0
-            }
-          }
-        },
-        {
-          "name": "Justin",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls Won": {
-              "avg": 0.94,
-              "p1": 55.0,
-              "p2": 24.2,
-              "p3": 9.5
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Birmingham vs Portsmouth",
-      "team_season": {
-        "home": {
-          "n": 13,
-          "for": {
-            "sh": 14.31,
-            "foulsC": 11.0,
-            "foulsD": 10.54,
-            "tackles": 14.62,
-            "cards": 1.85,
-            "possession": 51.85
-          },
-          "against": {
-            "sh": 13.77,
-            "foulsC": 10.54,
-            "foulsD": 11.0,
-            "tackles": 14.85,
-            "cards": 1.77
-          }
-        },
-        "away": {
-          "n": 13,
-          "for": {
-            "sh": 10.62,
-            "foulsC": 11.85,
-            "foulsD": 11.62,
-            "tackles": 13.46,
-            "cards": 1.77,
-            "possession": 50.38
-          },
-          "against": {
-            "sh": 12.0,
-            "foulsC": 11.62,
-            "foulsD": 11.85,
-            "tackles": 15.23,
-            "cards": 2.31
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 3.9,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Shein",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 0.93,
-              "p1": 54.2,
-              "p2": 23.9,
-              "p3": 9.9
-            }
-          }
-        },
-        {
-          "name": "Kamara",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.66,
-              "p1": 72.3,
-              "p2": 44.2,
-              "p3": 24.9
-            }
-          }
-        },
-        {
-          "name": "Devlin",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.25,
-              "p1": 63.7,
-              "p2": 33.8,
-              "p3": 16.0
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Bristol vs West Ham",
-      "team_season": {
-        "home": {
-          "n": 13,
-          "for": {
-            "sh": 13.08,
-            "foulsC": 9.38,
-            "foulsD": 10.85,
-            "tackles": 15.92,
-            "cards": 1.77,
-            "possession": 48.23
-          },
-          "against": {
-            "sh": 13.31,
-            "foulsC": 10.85,
-            "foulsD": 9.38,
-            "tackles": 14.38,
-            "cards": 2.08
-          }
-        },
-        "away": {
-          "n": 13,
-          "for": {
-            "sh": 15.92,
-            "foulsC": 11.62,
-            "foulsD": 10.31,
-            "tackles": 17.38,
-            "cards": 2.38,
-            "possession": 56.23
-          },
-          "against": {
-            "sh": 10.85,
-            "foulsC": 10.31,
-            "foulsD": 11.62,
-            "tackles": 13.92,
-            "cards": 1.38
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 1.0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Jed Wallace",
-          "side": "home",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 0.97,
-              "p1": 56.2,
-              "p2": 25.5,
-              "p3": 9.7
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Burnley vs Sheff Utd",
-      "team_season": {
-        "home": {
-          "n": 13,
-          "for": {
-            "sh": 13.85,
-            "foulsC": 10.85,
-            "foulsD": 10.85,
-            "tackles": 13.38,
-            "cards": 2.31,
-            "possession": 52.85
-          },
-          "against": {
-            "sh": 12.92,
-            "foulsC": 10.92,
-            "foulsD": 10.77,
-            "tackles": 17.54,
-            "cards": 2.08
-          }
-        },
-        "away": {
-          "n": 15,
-          "for": {
-            "sh": 12.0,
-            "foulsC": 10.47,
-            "foulsD": 12.2,
-            "tackles": 15.93,
-            "cards": 2.07,
-            "possession": 44.73
-          },
-          "against": {
-            "sh": 12.6,
-            "foulsC": 12.2,
-            "foulsD": 10.47,
-            "tackles": 13.4,
-            "cards": 2.07
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 1.1,
-          "Fouls": 2.3,
-          "Fouls Won": 2.4,
-          "Tackles": 1.5,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 2.8,
-          "Fouls": 1.8,
-          "Fouls Won": 2.2,
-          "Tackles": 1.5,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Igor Julio",
+          "name": "Chris Richards",
           "side": "away",
           "pos": "",
           "xi": "FootyMetrics",
@@ -504,927 +334,72 @@
           "opp_mult": "1.0x",
           "stats": {
             "Tackles": {
-              "avg": 1.53,
-              "p1": 70.0,
-              "p2": 41.0,
-              "p3": 21.6
+              "avg": 2.21,
+              "p1": 80.0,
+              "p2": 55.5,
+              "p3": 35.2
             }
           }
         },
         {
-          "name": "Sonne",
+          "name": "Jaydee Canvot",
           "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 0.96,
-              "p1": 55.9,
-              "p2": 24.9,
-              "p3": 9.6
-            },
-            "Fouls": {
-              "avg": 0.93,
-              "p1": 55.2,
-              "p2": 23.8,
-              "p3": 9.3
-            }
-          }
-        },
-        {
-          "name": "Banel",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls": {
-              "avg": 0.83,
-              "p1": 51.1,
-              "p2": 20.6,
-              "p3": 7.5
-            },
-            "Fouls Won": {
-              "avg": 1.1,
-              "p1": 60.1,
-              "p2": 29.3,
-              "p3": 12.5
-            }
-          }
-        },
-        {
-          "name": "Kitching",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls": {
-              "avg": 1.37,
-              "p1": 65.9,
-              "p2": 36.4,
-              "p3": 18.3
-            }
-          }
-        },
-        {
-          "name": "Burrows",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.06,
-              "p1": 58.6,
-              "p2": 27.8,
-              "p3": 11.7
-            },
-            "Fouls": {
-              "avg": 0.9,
-              "p1": 53.6,
-              "p2": 23.0,
-              "p3": 9.0
-            },
-            "Fouls Won": {
-              "avg": 1.09,
-              "p1": 59.1,
-              "p2": 28.9,
-              "p3": 12.8
-            }
-          }
-        },
-        {
-          "name": "Peck",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls Won": {
-              "avg": 1.33,
-              "p1": 65.7,
-              "p2": 35.3,
-              "p3": 17.5
-            }
-          }
-        },
-        {
-          "name": "Laurent",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 0.93,
-              "p1": 54.7,
-              "p2": 24.3,
-              "p3": 9.2
-            }
-          }
-        },
-        {
-          "name": "Raghouber",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 0.93,
-              "p1": 54.4,
-              "p2": 23.9,
-              "p3": 9.3
-            }
-          }
-        },
-        {
-          "name": "Donovan",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Tackles": {
-              "avg": 1.55,
-              "p1": 69.5,
-              "p2": 41.4,
-              "p3": 22.2
-            }
-          }
-        },
-        {
-          "name": "Roberts",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls Won": {
-              "avg": 1.09,
-              "p1": 60.0,
-              "p2": 28.9,
-              "p3": 12.6
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Derby vs Blackburn",
-      "team_season": {
-        "home": {
-          "n": 13,
-          "for": {
-            "sh": 12.38,
-            "foulsC": 10.23,
-            "foulsD": 8.92,
-            "tackles": 16.77,
-            "cards": 1.77,
-            "possession": 50.54
-          },
-          "against": {
-            "sh": 14.92,
-            "foulsC": 8.92,
-            "foulsD": 10.23,
-            "tackles": 17.38,
-            "cards": 2.0
-          }
-        },
-        "away": {
-          "n": 13,
-          "for": {
-            "sh": 11.15,
-            "foulsC": 11.85,
-            "foulsD": 11.85,
-            "tackles": 18.69,
-            "cards": 2.38,
-            "possession": 48.92
-          },
-          "against": {
-            "sh": 17.46,
-            "foulsC": 11.92,
-            "foulsD": 12.0,
-            "tackles": 18.92,
-            "cards": 2.0
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 1.1,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Moussa Baradji",
-          "side": "home",
           "pos": "",
           "xi": "FootyMetrics",
           "opp": "",
           "opp_mult": "1.0x",
           "stats": {
-            "Fouls Won": {
-              "avg": 1.05,
-              "p1": 58.8,
-              "p2": 27.4,
-              "p3": 11.7
+            "Fouls": {
+              "avg": 0.87,
+              "p1": 52.3,
+              "p2": 21.7,
+              "p3": 8.3
             }
           }
         }
       ]
     },
     {
-      "match": "Middlesbrough vs Preston",
+      "match": "Brighton vs Man United",
       "team_season": {
         "home": {
-          "n": 13,
-          "for": {
-            "sh": 18.38,
-            "foulsC": 10.69,
-            "foulsD": 11.77,
-            "tackles": 16.08,
-            "cards": 1.38,
-            "possession": 60.31
-          },
-          "against": {
-            "sh": 9.77,
-            "foulsC": 11.77,
-            "foulsD": 10.69,
-            "tackles": 17.92,
-            "cards": 1.85
-          }
-        },
-        "away": {
           "n": 12,
           "for": {
-            "sh": 10.75,
-            "foulsC": 13.0,
-            "foulsD": 9.25,
-            "tackles": 16.83,
-            "cards": 2.75,
-            "possession": 35.42
-          },
-          "against": {
-            "sh": 18.83,
-            "foulsC": 9.25,
-            "foulsD": 13.0,
-            "tackles": 11.17,
-            "cards": 1.67
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 3.4,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Delano Burgzorg",
-          "side": "home",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.6,
-              "p1": 70.8,
-              "p2": 42.6,
-              "p3": 23.4
-            }
-          }
-        },
-        {
-          "name": "Thierry Small",
-          "side": "home",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.81,
-              "p1": 74.5,
-              "p2": 47.1,
-              "p3": 28.0
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Millwall vs Wolves",
-      "team_season": {
-        "home": {
-          "n": 13,
-          "for": {
-            "sh": 14.15,
-            "foulsC": 12.23,
-            "foulsD": 10.46,
-            "tackles": 13.38,
-            "cards": 2.46,
-            "possession": 48.08
-          },
-          "against": {
-            "sh": 13.85,
-            "foulsC": 10.46,
-            "foulsD": 12.15,
-            "tackles": 12.69,
-            "cards": 2.54
-          }
-        },
-        "away": {
-          "n": 14,
-          "for": {
-            "sh": 16.21,
-            "foulsC": 11.29,
-            "foulsD": 11.07,
-            "tackles": 15.64,
-            "cards": 1.71,
-            "possession": 54.14
-          },
-          "against": {
-            "sh": 10.93,
-            "foulsC": 11.07,
-            "foulsD": 11.29,
-            "tackles": 16.86,
-            "cards": 2.14
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 0,
-          "Fouls": 1.4,
-          "Fouls Won": 0.9,
-          "Tackles": 2.1,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 2.5,
-          "Fouls": 2.4,
-          "Fouls Won": 0.7,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Derek Mazou Sacko",
-          "side": "away",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.18,
-              "p1": 61.8,
-              "p2": 31.1,
-              "p3": 14.7
-            }
-          }
-        },
-        {
-          "name": "Crama",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls": {
-              "avg": 1.07,
-              "p1": 59.9,
-              "p2": 28.6,
-              "p3": 12.0
-            },
-            "Fouls Won": {
-              "avg": 0.66,
-              "p1": 44.8,
-              "p2": 15.1,
-              "p3": 4.4
-            }
-          }
-        },
-        {
-          "name": "Cooper",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls": {
-              "avg": 1.35,
-              "p1": 66.3,
-              "p2": 36.3,
-              "p3": 17.7
-            }
-          }
-        },
-        {
-          "name": "Sykes",
-          "side": "away",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.32,
-              "p1": 65.8,
-              "p2": 35.7,
-              "p3": 16.8
-            }
-          }
-        },
-        {
-          "name": "Marshall Nyasha Munetsi",
-          "side": "home",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls": {
-              "avg": 1.43,
-              "p1": 67.9,
-              "p2": 38.7,
-              "p3": 19.7
-            }
-          }
-        },
-        {
-          "name": "Mosquera",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Tackles": {
-              "avg": 2.08,
-              "p1": 78.3,
-              "p2": 52.9,
-              "p3": 32.9
-            }
-          }
-        },
-        {
-          "name": "Gomes",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Fouls Won": {
-              "avg": 0.91,
-              "p1": 53.9,
-              "p2": 23.4,
-              "p3": 8.7
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Norwich vs Lincoln",
-      "team_season": {
-        "home": {
-          "n": 13,
-          "for": {
-            "sh": 15.46,
-            "foulsC": 12.15,
-            "foulsD": 10.54,
-            "tackles": 16.08,
-            "cards": 2.38,
-            "possession": 52.54
-          },
-          "against": {
-            "sh": 11.69,
-            "foulsC": 10.54,
-            "foulsD": 12.15,
-            "tackles": 17.0,
-            "cards": 1.85
-          }
-        },
-        "away": {
-          "n": 15,
-          "for": {
-            "sh": 10.47,
-            "foulsC": 11.8,
-            "foulsD": 11.4,
-            "tackles": 16.2,
-            "cards": 2.47,
-            "possession": 38.53
-          },
-          "against": {
-            "sh": 17.6,
-            "foulsC": 11.4,
-            "foulsD": 11.8,
-            "tackles": 12.2,
-            "cards": 2.6
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 1.9,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 1.8,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Tom Bayliss",
-          "side": "home",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.92,
-              "p1": 75.9,
-              "p2": 50.0,
-              "p3": 29.9
-            }
-          }
-        },
-        {
-          "name": "Harry Darling",
-          "side": "away",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 0.92,
-              "p1": 54.2,
-              "p2": 23.7,
-              "p3": 9.5
-            }
-          }
-        },
-        {
-          "name": "Ruairi Mcconville",
-          "side": "away",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 0.85,
-              "p1": 52.0,
-              "p2": 20.8,
-              "p3": 7.9
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Southampton vs Cardiff",
-      "team_season": {
-        "home": {
-          "n": 13,
-          "for": {
-            "sh": 15.62,
-            "foulsC": 9.23,
-            "foulsD": 12.92,
-            "tackles": 12.54,
-            "cards": 2.0,
-            "possession": 53.85
-          },
-          "against": {
-            "sh": 15.23,
-            "foulsC": 12.92,
-            "foulsD": 9.23,
-            "tackles": 15.31,
-            "cards": 2.92
-          }
-        },
-        "away": {
-          "n": 12,
-          "for": {
-            "sh": 13.75,
-            "foulsC": 10.92,
-            "foulsD": 12.17,
-            "tackles": 15.17,
-            "cards": 1.75,
-            "possession": 56.42
-          },
-          "against": {
-            "sh": 18.08,
+            "sh": 22.17,
             "foulsC": 12.0,
-            "foulsD": 10.83,
-            "tackles": 18.25,
+            "foulsD": 9.08,
+            "tackles": 14.5,
+            "cards": 2.0,
+            "possession": 65.08
+          },
+          "against": {
+            "sh": 6.75,
+            "foulsC": 9.08,
+            "foulsD": 12.0,
+            "tackles": 15.0,
+            "cards": 2.17
+          }
+        },
+        "away": {
+          "n": 12,
+          "for": {
+            "sh": 15.17,
+            "foulsC": 10.67,
+            "foulsD": 11.67,
+            "tackles": 16.33,
+            "cards": 2.58,
+            "possession": 51.17
+          },
+          "against": {
+            "sh": 13.5,
+            "foulsC": 11.67,
+            "foulsD": 10.67,
+            "tackles": 14.67,
             "cards": 1.92
           }
         }
       },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 1.3,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Schlotterbeck",
-          "side": "home",
-          "pos": "",
-          "xi": "Both",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.3,
-              "p1": 64.8,
-              "p2": 34.8,
-              "p3": 16.8
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Watford vs QPR",
-      "team_season": {
-        "home": {
-          "n": 14,
-          "for": {
-            "sh": 15.14,
-            "foulsC": 11.29,
-            "foulsD": 10.0,
-            "tackles": 15.21,
-            "cards": 2.36,
-            "possession": 47.07
-          },
-          "against": {
-            "sh": 15.14,
-            "foulsC": 10.0,
-            "foulsD": 11.29,
-            "tackles": 19.36,
-            "cards": 2.36
-          }
-        },
-        "away": {
-          "n": 12,
-          "for": {
-            "sh": 13.33,
-            "foulsC": 9.75,
-            "foulsD": 11.83,
-            "tackles": 13.08,
-            "cards": 2.17,
-            "possession": 50.33
-          },
-          "against": {
-            "sh": 12.83,
-            "foulsC": 11.83,
-            "foulsD": 9.75,
-            "tackles": 13.92,
-            "cards": 1.5
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 1.1,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Jonathan Varane",
-          "side": "home",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.06,
-              "p1": 58.5,
-              "p2": 28.1,
-              "p3": 11.8
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "West Brom vs Stoke",
-      "team_season": {
-        "home": {
-          "n": 12,
-          "for": {
-            "sh": 15.58,
-            "foulsC": 10.42,
-            "foulsD": 13.08,
-            "tackles": 16.08,
-            "cards": 1.67,
-            "possession": 60.5
-          },
-          "against": {
-            "sh": 9.42,
-            "foulsC": 13.08,
-            "foulsD": 10.42,
-            "tackles": 18.83,
-            "cards": 2.92
-          }
-        },
-        "away": {
-          "n": 12,
-          "for": {
-            "sh": 11.58,
-            "foulsC": 13.75,
-            "foulsD": 10.75,
-            "tackles": 15.17,
-            "cards": 2.83,
-            "possession": 46.42
-          },
-          "against": {
-            "sh": 16.5,
-            "foulsC": 10.75,
-            "foulsD": 13.75,
-            "tackles": 16.92,
-            "cards": 1.5
-          }
-        }
-      },
-      "league": "Championship",
-      "ref": "TBD",
-      "ref_avg": "N/A",
-      "ref_mult": "1.0x",
-      "totals": {
-        "home": {
-          "Shots": 1.8,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        },
-        "away": {
-          "Shots": 0,
-          "Fouls": 0,
-          "Fouls Won": 0,
-          "Tackles": 0,
-          "Cards": 0
-        }
-      },
-      "players": [
-        {
-          "name": "Ethan Galbraith",
-          "side": "home",
-          "pos": "",
-          "xi": "FootyMetrics",
-          "opp": "",
-          "opp_mult": "1.0x",
-          "stats": {
-            "Shots": {
-              "avg": 1.82,
-              "p1": 74.8,
-              "p2": 47.9,
-              "p3": 28.4
-            }
-          }
-        }
-      ]
-    },
-    {
-      "match": "Wrexham vs Bolton",
-      "team_season": {
-        "home": {
-          "n": 12,
-          "for": {
-            "sh": 11.25,
-            "foulsC": 10.42,
-            "foulsD": 10.83,
-            "tackles": 14.67,
-            "cards": 1.58,
-            "possession": 47.58
-          },
-          "against": {
-            "sh": 12.17,
-            "foulsC": 10.83,
-            "foulsD": 10.42,
-            "tackles": 13.5,
-            "cards": 2.0
-          }
-        },
-        "away": {
-          "n": 13,
-          "for": {
-            "sh": 13.31,
-            "foulsC": 10.92,
-            "foulsD": 10.08,
-            "tackles": 16.08,
-            "cards": 2.0,
-            "possession": 48.31
-          },
-          "against": {
-            "sh": 13.69,
-            "foulsC": 10.15,
-            "foulsD": 10.85,
-            "tackles": 15.69,
-            "cards": 1.23
-          }
-        }
-      },
-      "league": "Championship",
+      "league": "Premier League",
       "ref": "TBD",
       "ref_avg": "N/A",
       "ref_mult": "1.0x",
@@ -1432,8 +407,2625 @@
         "home": {
           "Shots": 0,
           "Fouls": 2.5,
+          "Fouls Won": 2.2,
+          "Tackles": 4.1,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 1.3,
+          "Fouls Won": 1.0,
+          "Tackles": 5.2,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Bruno Fernandes",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.3,
+              "p1": 65.0,
+              "p2": 34.6,
+              "p3": 17.0
+            }
+          }
+        },
+        {
+          "name": "Pascal Struijk",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.35,
+              "p1": 65.9,
+              "p2": 36.1,
+              "p3": 17.9
+            },
+            "Tackles": {
+              "avg": 1.27,
+              "p1": 64.2,
+              "p2": 34.0,
+              "p3": 16.6
+            }
+          }
+        },
+        {
+          "name": "Diogo Dalot",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 2.26,
+              "p1": 79.9,
+              "p2": 56.7,
+              "p3": 36.4
+            }
+          }
+        },
+        {
+          "name": "Jack Hinshelwood",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.35,
+              "p1": 66.5,
+              "p2": 36.7,
+              "p3": 18.3
+            }
+          }
+        },
+        {
+          "name": "Noussair Mazraoui",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.55,
+              "p1": 70.0,
+              "p2": 42.0,
+              "p3": 22.1
+            }
+          }
+        },
+        {
+          "name": "Kobbie Mainoo",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.86,
+              "p1": 75.0,
+              "p2": 48.6,
+              "p3": 28.8
+            }
+          }
+        },
+        {
+          "name": "Bryan Mbeumo",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 0.94,
+              "p1": 55.3,
+              "p2": 24.0,
+              "p3": 9.2
+            }
+          }
+        },
+        {
+          "name": "Luke Shaw",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 0.99,
+              "p1": 56.6,
+              "p2": 26.1,
+              "p3": 10.3
+            }
+          }
+        },
+        {
+          "name": "Charalampos Kostoulas",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.04,
+              "p1": 58.0,
+              "p2": 27.5,
+              "p3": 11.5
+            }
+          }
+        },
+        {
+          "name": "Maxim De Cuyper",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.54,
+              "p1": 70.2,
+              "p2": 41.6,
+              "p3": 21.5
+            }
+          }
+        },
+        {
+          "name": "Luka Vuskovic",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.04,
+              "p1": 58.5,
+              "p2": 26.8,
+              "p3": 11.6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Liverpool vs Coventry",
+      "team_season": {
+        "home": {
+          "n": 15,
+          "for": {
+            "sh": 17.33,
+            "foulsC": 13.67,
+            "foulsD": 9.47,
+            "tackles": 15.33,
+            "cards": 2.2,
+            "possession": 51.8
+          },
+          "against": {
+            "sh": 13.47,
+            "foulsC": 9.47,
+            "foulsD": 13.67,
+            "tackles": 17.67,
+            "cards": 2.0
+          }
+        },
+        "away": {
+          "n": 9,
+          "for": {
+            "sh": 10.0,
+            "foulsC": 11.22,
+            "foulsD": 12.22,
+            "tackles": 13.11,
+            "cards": 1.44,
+            "possession": 40.56
+          },
+          "against": {
+            "sh": 18.89,
+            "foulsC": 12.22,
+            "foulsD": 11.22,
+            "tackles": 14.11,
+            "cards": 1.11
+          }
+        }
+      },
+      "league": "Premier League",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 3.3,
+          "Fouls": 2.4,
+          "Fouls Won": 0.9,
+          "Tackles": 5.0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 2.5,
           "Fouls Won": 0,
-          "Tackles": 0.9,
+          "Tackles": 0,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Gustavo Hamer",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.88,
+              "p1": 75.0,
+              "p2": 48.5,
+              "p3": 28.8
+            }
+          }
+        },
+        {
+          "name": "Bobby Thomas",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.09,
+              "p1": 60.0,
+              "p2": 28.7,
+              "p3": 12.5
+            },
+            "Fouls Won": {
+              "avg": 0.94,
+              "p1": 55.7,
+              "p2": 24.1,
+              "p3": 9.4
+            }
+          }
+        },
+        {
+          "name": "Florian Wirtz",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.58,
+              "p1": 70.3,
+              "p2": 42.1,
+              "p3": 22.7
+            }
+          }
+        },
+        {
+          "name": "Tatsuhiro Sakamoto",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.4,
+              "p1": 67.2,
+              "p2": 37.7,
+              "p3": 19.2
+            },
+            "Tackles": {
+              "avg": 1.63,
+              "p1": 71.3,
+              "p2": 43.5,
+              "p3": 23.9
+            }
+          }
+        },
+        {
+          "name": "Aurele Amenda",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.33,
+              "p1": 64.8,
+              "p2": 35.9,
+              "p3": 17.6
+            },
+            "Tackles": {
+              "avg": 0.66,
+              "p1": 44.5,
+              "p2": 15.1,
+              "p3": 4.7
+            }
+          }
+        },
+        {
+          "name": "Victor Torp",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.9,
+              "p1": 75.2,
+              "p2": 49.4,
+              "p3": 30.0
+            }
+          }
+        },
+        {
+          "name": "Jeremy Jacquet",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 0.91,
+              "p1": 54.5,
+              "p2": 23.8,
+              "p3": 8.8
+            }
+          }
+        },
+        {
+          "name": "Jack Rudoni",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 0.85,
+              "p1": 51.4,
+              "p2": 21.7,
+              "p3": 7.9
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Nottm Forest vs Fulham",
+      "team_season": {
+        "home": {
+          "n": 9,
+          "for": {
+            "sh": 13.67,
+            "foulsC": 14.44,
+            "foulsD": 10.89,
+            "tackles": 18.11,
+            "cards": 2.22,
+            "possession": 41.67
+          },
+          "against": {
+            "sh": 11.0,
+            "foulsC": 10.89,
+            "foulsD": 14.44,
+            "tackles": 13.78,
+            "cards": 1.67
+          }
+        },
+        "away": {
+          "n": 10,
+          "for": {
+            "sh": 10.6,
+            "foulsC": 10.5,
+            "foulsD": 8.8,
+            "tackles": 16.4,
+            "cards": 2.2,
+            "possession": 51.6
+          },
+          "against": {
+            "sh": 13.9,
+            "foulsC": 8.8,
+            "foulsD": 10.5,
+            "tackles": 14.7,
+            "cards": 0.9
+          }
+        }
+      },
+      "league": "Premier League",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 1.1,
+          "Fouls": 2.2,
+          "Fouls Won": 1.0,
+          "Tackles": 0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 1.1,
+          "Fouls": 1.1,
+          "Fouls Won": 1.1,
+          "Tackles": 1.6,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Nikola Milenkovic",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.07,
+              "p1": 58.9,
+              "p2": 28.5,
+              "p3": 11.6
+            }
+          }
+        },
+        {
+          "name": "Murillo",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.06,
+              "p1": 58.1,
+              "p2": 27.9,
+              "p3": 11.9
+            }
+          }
+        },
+        {
+          "name": "Gonzalo Garcia Torres",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.03,
+              "p1": 58.1,
+              "p2": 27.0,
+              "p3": 11.3
+            }
+          }
+        },
+        {
+          "name": "Calvin Bassey",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.16,
+              "p1": 60.9,
+              "p2": 30.8,
+              "p3": 14.1
+            }
+          }
+        },
+        {
+          "name": "Sander Berge",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.07,
+              "p1": 59.5,
+              "p2": 28.1,
+              "p3": 11.6
+            }
+          }
+        },
+        {
+          "name": "Kenny Tete",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 0.97,
+              "p1": 55.5,
+              "p2": 25.4,
+              "p3": 10.2
+            }
+          }
+        },
+        {
+          "name": "Neco Williams",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.11,
+              "p1": 60.8,
+              "p2": 29.5,
+              "p3": 12.9
+            }
+          }
+        },
+        {
+          "name": "Jair Cunha",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.63,
+              "p1": 71.6,
+              "p2": 43.2,
+              "p3": 23.9
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Sunderland vs Hull",
+      "team_season": {
+        "home": {
+          "n": 13,
+          "for": {
+            "sh": 13.0,
+            "foulsC": 11.77,
+            "foulsD": 14.08,
+            "tackles": 15.38,
+            "cards": 2.23,
+            "possession": 45.38
+          },
+          "against": {
+            "sh": 10.85,
+            "foulsC": 14.08,
+            "foulsD": 11.77,
+            "tackles": 13.92,
+            "cards": 2.38
+          }
+        },
+        "away": {
+          "n": 10,
+          "for": {
+            "sh": 10.2,
+            "foulsC": 10.7,
+            "foulsD": 9.0,
+            "tackles": 16.9,
+            "cards": 3.5,
+            "possession": 35.0
+          },
+          "against": {
+            "sh": 15.5,
+            "foulsC": 9.0,
+            "foulsD": 10.7,
+            "tackles": 13.2,
+            "cards": 1.1
+          }
+        }
+      },
+      "league": "Premier League",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 0,
+          "Fouls": 1.0,
+          "Fouls Won": 0,
+          "Tackles": 3.0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 0,
+          "Fouls Won": 1.1,
+          "Tackles": 5.7,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Joe Gelhardt",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.87,
+              "p1": 75.2,
+              "p2": 49.0,
+              "p3": 28.7
+            }
+          }
+        },
+        {
+          "name": "Nordi Mukiele",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 2.18,
+              "p1": 79.3,
+              "p2": 55.1,
+              "p3": 35.4
+            }
+          }
+        },
+        {
+          "name": "Noah Sadiki",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.91,
+              "p1": 75.9,
+              "p2": 50.1,
+              "p3": 30.0
+            }
+          }
+        },
+        {
+          "name": "John Egan",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.14,
+              "p1": 60.7,
+              "p2": 30.5,
+              "p3": 13.6
+            }
+          }
+        },
+        {
+          "name": "Luke O'Nien",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.63,
+              "p1": 71.5,
+              "p2": 43.2,
+              "p3": 23.8
+            }
+          }
+        },
+        {
+          "name": "Mohamed Belloumi",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.03,
+              "p1": 58.2,
+              "p2": 27.1,
+              "p3": 10.9
+            }
+          }
+        },
+        {
+          "name": "Reinildo Mandava",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.07,
+              "p1": 59.6,
+              "p2": 27.9,
+              "p3": 11.6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Espanyol vs Barcelona",
+      "team_season": {
+        "home": {
+          "n": 8,
+          "for": {
+            "sh": 14.12,
+            "foulsC": 15.5,
+            "foulsD": 11.0,
+            "tackles": 15.0,
+            "cards": 2.75,
+            "possession": 53.75
+          },
+          "against": {
+            "sh": 11.0,
+            "foulsC": 11.0,
+            "foulsD": 15.5,
+            "tackles": 16.38,
+            "cards": 3.0
+          }
+        },
+        "away": {
+          "n": 12,
+          "for": {
+            "sh": 18.92,
+            "foulsC": 10.08,
+            "foulsD": 11.58,
+            "tackles": 15.42,
+            "cards": 1.0,
+            "possession": 68.17
+          },
+          "against": {
+            "sh": 9.0,
+            "foulsC": 11.58,
+            "foulsD": 10.08,
+            "tackles": 17.75,
+            "cards": 2.0
+          }
+        }
+      },
+      "league": "La Liga",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 0,
+          "Fouls": 1.1,
+          "Fouls Won": 0,
+          "Tackles": 0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0.9,
+          "Fouls": 3.0,
+          "Fouls Won": 0,
+          "Tackles": 0,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Marc Bernal",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 0.92,
+              "p1": 54.6,
+              "p2": 23.7,
+              "p3": 9.0
+            }
+          }
+        },
+        {
+          "name": "Joao Cancelo",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.09,
+              "p1": 59.9,
+              "p2": 28.5,
+              "p3": 12.3
+            }
+          }
+        },
+        {
+          "name": "Jules Kounde",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 0.88,
+              "p1": 53.0,
+              "p2": 21.9,
+              "p3": 8.4
+            }
+          }
+        },
+        {
+          "name": "Lamine Yamal",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.02,
+              "p1": 57.8,
+              "p2": 26.2,
+              "p3": 11.1
+            }
+          }
+        },
+        {
+          "name": "Quilindschy Hartman",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.07,
+              "p1": 58.4,
+              "p2": 28.4,
+              "p3": 12.4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Levante vs Valencia",
+      "team_season": {
+        "home": {
+          "n": 8,
+          "for": {
+            "sh": 17.5,
+            "foulsC": 11.38,
+            "foulsD": 12.12,
+            "tackles": 18.0,
+            "cards": 2.5,
+            "possession": 44.5
+          },
+          "against": {
+            "sh": 13.75,
+            "foulsC": 12.12,
+            "foulsD": 11.38,
+            "tackles": 15.88,
+            "cards": 2.25
+          }
+        },
+        "away": {
+          "n": 11,
+          "for": {
+            "sh": 9.45,
+            "foulsC": 13.55,
+            "foulsD": 10.82,
+            "tackles": 18.73,
+            "cards": 1.73,
+            "possession": 49.91
+          },
+          "against": {
+            "sh": 15.09,
+            "foulsC": 10.82,
+            "foulsD": 13.55,
+            "tackles": 15.82,
+            "cards": 1.91
+          }
+        }
+      },
+      "league": "La Liga",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 0,
+          "Fouls": 0.8,
+          "Fouls Won": 1.2,
+          "Tackles": 2.0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 2.5,
+          "Fouls Won": 1.2,
+          "Tackles": 1.1,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Luis Rioja",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.98,
+              "p1": 76.6,
+              "p2": 51.2,
+              "p3": 30.8
+            }
+          }
+        },
+        {
+          "name": "Adrian Dela",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.22,
+              "p1": 63.1,
+              "p2": 32.3,
+              "p3": 15.3
+            }
+          }
+        },
+        {
+          "name": "Marc Santos",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.36,
+              "p1": 66.2,
+              "p2": 36.5,
+              "p3": 17.9
+            }
+          }
+        },
+        {
+          "name": "Aissa Mandi",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.11,
+              "p1": 60.3,
+              "p2": 29.4,
+              "p3": 12.8
+            }
+          }
+        },
+        {
+          "name": "Roger Brugue",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.11,
+              "p1": 60.0,
+              "p2": 29.6,
+              "p3": 13.3
+            }
+          }
+        },
+        {
+          "name": "Javi Guerra",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.2,
+              "p1": 62.6,
+              "p2": 31.9,
+              "p3": 14.5
+            }
+          }
+        },
+        {
+          "name": "Jose Copete",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 0.83,
+              "p1": 51.8,
+              "p2": 20.4,
+              "p3": 7.4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Rayo Vallecano vs Atlético de Madrid",
+      "team_season": {
+        "home": {
+          "n": 9,
+          "for": {
+            "sh": 16.56,
+            "foulsC": 11.56,
+            "foulsD": 13.56,
+            "tackles": 15.44,
+            "cards": 2.67,
+            "possession": 52.11
+          },
+          "against": {
+            "sh": 13.44,
+            "foulsC": 13.56,
+            "foulsD": 11.56,
+            "tackles": 15.44,
+            "cards": 1.67
+          }
+        },
+        "away": {
+          "n": 14,
+          "for": {
+            "sh": 14.79,
+            "foulsC": 10.5,
+            "foulsD": 12.71,
+            "tackles": 16.36,
+            "cards": 1.79,
+            "possession": 56.29
+          },
+          "against": {
+            "sh": 12.29,
+            "foulsC": 12.71,
+            "foulsD": 10.5,
+            "tackles": 15.64,
+            "cards": 1.79
+          }
+        }
+      },
+      "league": "La Liga",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 1.2,
+          "Fouls": 3.8,
+          "Fouls Won": 1.0,
+          "Tackles": 6.7,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0.8,
+          "Fouls": 1.3,
+          "Fouls Won": 0,
+          "Tackles": 0,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Mujaid Sadick",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.0,
+              "p1": 57.4,
+              "p2": 25.8,
+              "p3": 10.9
+            }
+          }
+        },
+        {
+          "name": "Alvaro Garcia",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.84,
+              "p1": 74.6,
+              "p2": 48.3,
+              "p3": 28.7
+            }
+          }
+        },
+        {
+          "name": "Andrei Ratiu",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.02,
+              "p1": 57.5,
+              "p2": 26.7,
+              "p3": 10.9
+            }
+          }
+        },
+        {
+          "name": "Sergio Camello",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.54,
+              "p1": 69.6,
+              "p2": 41.2,
+              "p3": 22.1
+            },
+            "Tackles": {
+              "avg": 0.88,
+              "p1": 53.3,
+              "p2": 22.4,
+              "p3": 8.3
+            }
+          }
+        },
+        {
+          "name": "Marc Pubill",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.31,
+              "p1": 65.4,
+              "p2": 35.4,
+              "p3": 17.3
+            }
+          }
+        },
+        {
+          "name": "Unai Lopez",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.24,
+              "p1": 63.4,
+              "p2": 33.1,
+              "p3": 15.4
+            },
+            "Tackles": {
+              "avg": 1.86,
+              "p1": 74.6,
+              "p2": 48.5,
+              "p3": 29.2
+            }
+          }
+        },
+        {
+          "name": "Jorge De Frutos",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.13,
+              "p1": 60.6,
+              "p2": 30.1,
+              "p3": 13.1
+            },
+            "Tackles": {
+              "avg": 1.09,
+              "p1": 59.3,
+              "p2": 29.3,
+              "p3": 12.4
+            }
+          }
+        },
+        {
+          "name": "Johnny Cardoso",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 0.78,
+              "p1": 49.2,
+              "p2": 19.4,
+              "p3": 6.6
+            }
+          }
+        },
+        {
+          "name": "Pathe Ciss",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.09,
+              "p1": 59.7,
+              "p2": 28.8,
+              "p3": 12.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Real Sociedad vs Osasuna",
+      "team_season": {
+        "home": {
+          "n": 12,
+          "for": {
+            "sh": 15.25,
+            "foulsC": 13.58,
+            "foulsD": 12.0,
+            "tackles": 18.0,
+            "cards": 2.33,
+            "possession": 55.92
+          },
+          "against": {
+            "sh": 11.58,
+            "foulsC": 12.0,
+            "foulsD": 13.58,
+            "tackles": 16.33,
+            "cards": 2.92
+          }
+        },
+        "away": {
+          "n": 11,
+          "for": {
+            "sh": 13.0,
+            "foulsC": 13.73,
+            "foulsD": 10.09,
+            "tackles": 16.09,
+            "cards": 2.27,
+            "possession": 49.18
+          },
+          "against": {
+            "sh": 14.27,
+            "foulsC": 10.09,
+            "foulsD": 13.73,
+            "tackles": 16.73,
+            "cards": 1.55
+          }
+        }
+      },
+      "league": "La Liga",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 4.3,
+          "Fouls": 4.9,
+          "Fouls Won": 0,
+          "Tackles": 0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 1.1,
+          "Fouls Won": 0,
+          "Tackles": 2.1,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Aimar Oroz",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.51,
+              "p1": 68.8,
+              "p2": 40.3,
+              "p3": 21.2
+            }
+          }
+        },
+        {
+          "name": "Jon Martin Vicente",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.12,
+              "p1": 60.2,
+              "p2": 29.8,
+              "p3": 12.9
+            },
+            "Tackles": {
+              "avg": 2.15,
+              "p1": 78.7,
+              "p2": 54.4,
+              "p3": 34.3
+            }
+          }
+        },
+        {
+          "name": "Ruben Garcia",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 2.07,
+              "p1": 78.0,
+              "p2": 52.4,
+              "p3": 32.6
+            }
+          }
+        },
+        {
+          "name": "Lucas Torro",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.11,
+              "p1": 60.6,
+              "p2": 29.5,
+              "p3": 13.1
+            }
+          }
+        },
+        {
+          "name": "Valentin Rosier",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.29,
+              "p1": 64.8,
+              "p2": 35.1,
+              "p3": 16.8
+            }
+          }
+        },
+        {
+          "name": "Raul Moro",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.16,
+              "p1": 61.4,
+              "p2": 31.0,
+              "p3": 13.9
+            }
+          }
+        },
+        {
+          "name": "Jorge Herrando",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.06,
+              "p1": 58.9,
+              "p2": 28.2,
+              "p3": 11.9
+            }
+          }
+        },
+        {
+          "name": "Alejandro Catena",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.01,
+              "p1": 57.7,
+              "p2": 26.8,
+              "p3": 10.4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Cagliari vs Genoa",
+      "team_season": {
+        "home": {
+          "n": 9,
+          "for": {
+            "sh": 12.22,
+            "foulsC": 12.11,
+            "foulsD": 10.67,
+            "tackles": 15.0,
+            "cards": 1.89,
+            "possession": 45.22
+          },
+          "against": {
+            "sh": 17.11,
+            "foulsC": 10.89,
+            "foulsD": 12.0,
+            "tackles": 21.44,
+            "cards": 1.78
+          }
+        },
+        "away": {
+          "n": 8,
+          "for": {
+            "sh": 10.75,
+            "foulsC": 9.25,
+            "foulsD": 12.62,
+            "tackles": 18.0,
+            "cards": 1.5,
+            "possession": 43.5
+          },
+          "against": {
+            "sh": 15.88,
+            "foulsC": 12.62,
+            "foulsD": 9.25,
+            "tackles": 13.25,
+            "cards": 1.62
+          }
+        }
+      },
+      "league": "Serie A",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 1.0,
+          "Fouls": 2.1,
+          "Fouls Won": 2.0,
+          "Tackles": 1.4,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 0.8,
+          "Fouls Won": 0,
+          "Tackles": 2.4,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Johan Vasquez",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.02,
+              "p1": 57.4,
+              "p2": 26.8,
+              "p3": 11.3
+            }
+          }
+        },
+        {
+          "name": "Djibril Sow",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.0,
+              "p1": 57.2,
+              "p2": 26.2,
+              "p3": 10.5
+            }
+          }
+        },
+        {
+          "name": "Hamed Traore",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.39,
+              "p1": 66.9,
+              "p2": 37.3,
+              "p3": 19.1
+            }
+          }
+        },
+        {
+          "name": "Milutin Osmajic",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.08,
+              "p1": 59.1,
+              "p2": 28.6,
+              "p3": 12.1
+            },
+            "Fouls Won": {
+              "avg": 0.97,
+              "p1": 55.7,
+              "p2": 25.1,
+              "p3": 10.1
+            }
+          }
+        },
+        {
+          "name": "Morten Frendrup",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.04,
+              "p1": 57.9,
+              "p2": 27.6,
+              "p3": 11.3
+            }
+          }
+        },
+        {
+          "name": "Ze Pedro",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 0.84,
+              "p1": 51.4,
+              "p2": 21.4,
+              "p3": 7.8
+            }
+          }
+        },
+        {
+          "name": "Alessandro Romano",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 2.38,
+              "p1": 81.5,
+              "p2": 58.4,
+              "p3": 38.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Fiorentina vs Lazio",
+      "team_season": {
+        "home": {
+          "n": 10,
+          "for": {
+            "sh": 19.0,
+            "foulsC": 12.6,
+            "foulsD": 12.6,
+            "tackles": 15.3,
+            "cards": 1.9,
+            "possession": 47.5
+          },
+          "against": {
+            "sh": 11.4,
+            "foulsC": 12.6,
+            "foulsD": 12.6,
+            "tackles": 19.6,
+            "cards": 2.1
+          }
+        },
+        "away": {
+          "n": 8,
+          "for": {
+            "sh": 14.75,
+            "foulsC": 11.0,
+            "foulsD": 12.25,
+            "tackles": 13.25,
+            "cards": 1.5,
+            "possession": 51.75
+          },
+          "against": {
+            "sh": 13.38,
+            "foulsC": 12.25,
+            "foulsD": 11.0,
+            "tackles": 17.0,
+            "cards": 2.88
+          }
+        }
+      },
+      "league": "Serie A",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 3.0,
+          "Fouls": 1.1,
+          "Fouls Won": 0.9,
+          "Tackles": 2.2,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 2.3,
+          "Fouls Won": 2.4,
+          "Tackles": 0,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Cher Ndour",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.65,
+              "p1": 71.9,
+              "p2": 43.9,
+              "p3": 24.6
+            }
+          }
+        },
+        {
+          "name": "Kenneth Taylor",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.47,
+              "p1": 68.5,
+              "p2": 39.3,
+              "p3": 20.2
+            }
+          }
+        },
+        {
+          "name": "Alejandro Jimenez Sanchez",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.34,
+              "p1": 65.5,
+              "p2": 36.5,
+              "p3": 17.6
+            }
+          }
+        },
+        {
+          "name": "Dodo",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 0.89,
+              "p1": 53.4,
+              "p2": 22.4,
+              "p3": 8.9
+            }
+          }
+        },
+        {
+          "name": "Oliver Provstgaard",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.26,
+              "p1": 63.4,
+              "p2": 33.8,
+              "p3": 16.4
+            }
+          }
+        },
+        {
+          "name": "Nicolo Fagioli",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 2.15,
+              "p1": 78.8,
+              "p2": 54.0,
+              "p3": 34.1
+            }
+          }
+        },
+        {
+          "name": "Romano Floriani",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.05,
+              "p1": 58.8,
+              "p2": 27.9,
+              "p3": 11.6
+            }
+          }
+        },
+        {
+          "name": "Radu Dragusin",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.08,
+              "p1": 59.5,
+              "p2": 28.5,
+              "p3": 12.5
+            }
+          }
+        },
+        {
+          "name": "Diogo Leite",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 0.94,
+              "p1": 54.9,
+              "p2": 24.4,
+              "p3": 9.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Monza vs AC Milan",
+      "team_season": {
+        "home": {
+          "n": 8,
+          "for": {
+            "sh": 15.62,
+            "foulsC": 11.38,
+            "foulsD": 10.12,
+            "tackles": 19.25,
+            "cards": 1.75,
+            "possession": 43.75
+          },
+          "against": {
+            "sh": 14.25,
+            "foulsC": 10.12,
+            "foulsD": 11.38,
+            "tackles": 17.75,
+            "cards": 1.0
+          }
+        },
+        "away": {
+          "n": 11,
+          "for": {
+            "sh": 11.91,
+            "foulsC": 11.82,
+            "foulsD": 12.18,
+            "tackles": 15.73,
+            "cards": 2.55,
+            "possession": 54.18
+          },
+          "against": {
+            "sh": 13.36,
+            "foulsC": 12.18,
+            "foulsD": 11.82,
+            "tackles": 17.64,
+            "cards": 1.55
+          }
+        }
+      },
+      "league": "Serie A",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 0,
+          "Fouls": 5.2,
+          "Fouls Won": 2.5,
+          "Tackles": 2.4,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 1.0,
+          "Fouls": 3.3,
+          "Fouls Won": 1.4,
+          "Tackles": 1.6,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Fikayo Tomori",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 0.63,
+              "p1": 43.3,
+              "p2": 14.5,
+              "p3": 4.2
+            }
+          }
+        },
+        {
+          "name": "Idrissa Toure",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.01,
+              "p1": 57.5,
+              "p2": 26.9,
+              "p3": 10.9
+            }
+          }
+        },
+        {
+          "name": "Matteo Pessina",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 0.95,
+              "p1": 56.0,
+              "p2": 24.5,
+              "p3": 9.6
+            },
+            "Fouls": {
+              "avg": 1.2,
+              "p1": 62.8,
+              "p2": 31.6,
+              "p3": 14.6
+            }
+          }
+        },
+        {
+          "name": "Alphadjo Cisse",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.44,
+              "p1": 68.2,
+              "p2": 38.7,
+              "p3": 19.3
+            }
+          }
+        },
+        {
+          "name": "Ricardo Mangas",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.4,
+              "p1": 67.2,
+              "p2": 38.0,
+              "p3": 18.5
+            }
+          }
+        },
+        {
+          "name": "Goncalo Ramos",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.44,
+              "p1": 67.9,
+              "p2": 38.9,
+              "p3": 19.4
+            }
+          }
+        },
+        {
+          "name": "Strahinja Pavlovic",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 0.97,
+              "p1": 55.6,
+              "p2": 25.1,
+              "p3": 10.0
+            },
+            "Fouls Won": {
+              "avg": 1.03,
+              "p1": 58.1,
+              "p2": 26.9,
+              "p3": 10.8
+            },
+            "Tackles": {
+              "avg": 2.45,
+              "p1": 82.0,
+              "p2": 60.3,
+              "p3": 40.0
+            }
+          }
+        },
+        {
+          "name": "Jay Robinson",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.6,
+              "p1": 71.1,
+              "p2": 42.6,
+              "p3": 23.6
+            }
+          }
+        },
+        {
+          "name": "Koni De Winter",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.3,
+              "p1": 65.0,
+              "p2": 35.1,
+              "p3": 17.1
+            }
+          }
+        },
+        {
+          "name": "Andrea Carboni",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.06,
+              "p1": 59.1,
+              "p2": 27.9,
+              "p3": 11.7
+            }
+          }
+        },
+        {
+          "name": "Luka Modric",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 0.87,
+              "p1": 52.5,
+              "p2": 22.2,
+              "p3": 8.2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Roma vs Frosinone",
+      "team_season": {
+        "home": {
+          "n": 11,
+          "for": {
+            "sh": 20.18,
+            "foulsC": 11.64,
+            "foulsD": 9.91,
+            "tackles": 15.36,
+            "cards": 1.73,
+            "possession": 61.55
+          },
+          "against": {
+            "sh": 11.55,
+            "foulsC": 9.91,
+            "foulsD": 11.64,
+            "tackles": 16.27,
+            "cards": 2.0
+          }
+        },
+        "away": {
+          "n": 8,
+          "for": {
+            "sh": 19.62,
+            "foulsC": 15.5,
+            "foulsD": 10.38,
+            "tackles": 20.25,
+            "cards": 2.88,
+            "possession": 51.0
+          },
+          "against": {
+            "sh": 16.88,
+            "foulsC": 10.5,
+            "foulsD": 15.5,
+            "tackles": 16.75,
+            "cards": 2.25
+          }
+        }
+      },
+      "league": "Serie A",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 1.2,
+          "Fouls": 2.6,
+          "Fouls Won": 0,
+          "Tackles": 0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 1.8,
+          "Fouls": 3.6,
+          "Fouls Won": 4.9,
+          "Tackles": 2.4,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Daniele Ghilardi",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.44,
+              "p1": 67.0,
+              "p2": 38.7,
+              "p3": 20.1
+            }
+          }
+        },
+        {
+          "name": "Patrizio Masini",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.84,
+              "p1": 74.8,
+              "p2": 48.1,
+              "p3": 28.6
+            },
+            "Fouls Won": {
+              "avg": 1.49,
+              "p1": 69.1,
+              "p2": 40.0,
+              "p3": 20.5
+            }
+          }
+        },
+        {
+          "name": "Antonio Raimondo",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.11,
+              "p1": 60.3,
+              "p2": 29.6,
+              "p3": 12.7
+            }
+          }
+        },
+        {
+          "name": "Ilario Monterisi",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.01,
+              "p1": 56.9,
+              "p2": 26.4,
+              "p3": 11.1
+            }
+          }
+        },
+        {
+          "name": "Giorgi Kvernadze",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.3,
+              "p1": 64.3,
+              "p2": 35.0,
+              "p3": 16.7
+            }
+          }
+        },
+        {
+          "name": "Wesley",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.19,
+              "p1": 61.5,
+              "p2": 31.4,
+              "p3": 14.8
+            }
+          }
+        },
+        {
+          "name": "Gabriele Calvani",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.1,
+              "p1": 59.5,
+              "p2": 28.5,
+              "p3": 12.9
+            },
+            "Tackles": {
+              "avg": 2.39,
+              "p1": 81.0,
+              "p2": 58.1,
+              "p3": 39.3
+            }
+          }
+        },
+        {
+          "name": "Enzo Tchato",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.17,
+              "p1": 61.1,
+              "p2": 31.1,
+              "p3": 14.0
+            }
+          }
+        },
+        {
+          "name": "Gabriele Bracaglia",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.29,
+              "p1": 65.6,
+              "p2": 34.9,
+              "p3": 16.7
+            }
+          }
+        },
+        {
+          "name": "Leonardo Balerdi",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 1.16,
+              "p1": 61.3,
+              "p2": 31.0,
+              "p3": 13.9
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Torino vs Venezia",
+      "team_season": {
+        "home": {
+          "n": 10,
+          "for": {
+            "sh": 11.7,
+            "foulsC": 10.9,
+            "foulsD": 11.0,
+            "tackles": 16.8,
+            "cards": 0.8,
+            "possession": 49.3
+          },
+          "against": {
+            "sh": 13.8,
+            "foulsC": 11.0,
+            "foulsD": 10.6,
+            "tackles": 16.5,
+            "cards": 1.1
+          }
+        },
+        "away": {
+          "n": 8,
+          "for": {
+            "sh": 13.0,
+            "foulsC": 10.0,
+            "foulsD": 12.0,
+            "tackles": 15.75,
+            "cards": 1.62,
+            "possession": 51.12
+          },
+          "against": {
+            "sh": 15.12,
+            "foulsC": 12.38,
+            "foulsD": 10.0,
+            "tackles": 17.0,
+            "cards": 1.12
+          }
+        }
+      },
+      "league": "Serie A",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 0.9,
+          "Fouls": 1.5,
+          "Fouls Won": 2.0,
+          "Tackles": 3.8,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 2.2,
+          "Fouls Won": 0.8,
+          "Tackles": 0,
+          "Cards": 0
+        }
+      },
+      "players": [
+        {
+          "name": "Cesare Casadei",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.14,
+              "p1": 60.8,
+              "p2": 30.2,
+              "p3": 13.7
+            },
+            "Fouls Won": {
+              "avg": 0.78,
+              "p1": 49.4,
+              "p2": 19.3,
+              "p3": 6.6
+            }
+          }
+        },
+        {
+          "name": "Gianluca Busio",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 1.27,
+              "p1": 63.8,
+              "p2": 33.9,
+              "p3": 16.4
+            },
+            "Tackles": {
+              "avg": 2.33,
+              "p1": 80.8,
+              "p2": 58.0,
+              "p3": 37.7
+            }
+          }
+        },
+        {
+          "name": "Antoine Hainaut",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Shots": {
+              "avg": 0.94,
+              "p1": 55.2,
+              "p2": 24.1,
+              "p3": 9.7
+            },
+            "Fouls": {
+              "avg": 1.5,
+              "p1": 69.2,
+              "p2": 40.1,
+              "p3": 21.5
+            }
+          }
+        },
+        {
+          "name": "Pietro Comuzzo",
+          "side": "away",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls": {
+              "avg": 1.02,
+              "p1": 56.9,
+              "p2": 26.6,
+              "p3": 11.5
+            }
+          }
+        },
+        {
+          "name": "Ridgeciano Haps",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Tackles": {
+              "avg": 1.44,
+              "p1": 68.5,
+              "p2": 38.9,
+              "p3": 20.0
+            }
+          }
+        },
+        {
+          "name": "Toma Basic",
+          "side": "home",
+          "pos": "",
+          "xi": "FootyMetrics",
+          "opp": "",
+          "opp_mult": "1.0x",
+          "stats": {
+            "Fouls Won": {
+              "avg": 0.76,
+              "p1": 49.0,
+              "p2": 18.6,
+              "p3": 6.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "Brest vs Marseille",
+      "team_season": {
+        "home": {
+          "n": 7,
+          "for": {
+            "sh": 16.86,
+            "foulsC": 13.0,
+            "foulsD": 12.0,
+            "tackles": 16.71,
+            "cards": 2.14,
+            "possession": 44.43
+          },
+          "against": {
+            "sh": 11.14,
+            "foulsC": 12.0,
+            "foulsD": 13.0,
+            "tackles": 17.71,
+            "cards": 3.0
+          }
+        },
+        "away": {
+          "n": 11,
+          "for": {
+            "sh": 12.45,
+            "foulsC": 11.45,
+            "foulsD": 12.73,
+            "tackles": 14.91,
+            "cards": 1.45,
+            "possession": 57.18
+          },
+          "against": {
+            "sh": 14.82,
+            "foulsC": 12.73,
+            "foulsD": 11.45,
+            "tackles": 16.0,
+            "cards": 2.0
+          }
+        }
+      },
+      "league": "Ligue 1",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 3.5,
+          "Fouls": 0,
+          "Fouls Won": 0,
+          "Tackles": 0,
           "Cards": 0
         },
         "away": {
@@ -1446,50 +3038,113 @@
       },
       "players": [
         {
-          "name": "Hyam",
+          "name": "Pierre Emile Hojbjerg",
           "side": "home",
           "pos": "",
-          "xi": "Both",
+          "xi": "FootyMetrics",
           "opp": "",
           "opp_mult": "1.0x",
           "stats": {
-            "Fouls": {
-              "avg": 1.47,
-              "p1": 68.2,
-              "p2": 39.3,
-              "p3": 20.4
+            "Shots": {
+              "avg": 2.12,
+              "p1": 78.2,
+              "p2": 53.1,
+              "p3": 33.2
             }
           }
         },
         {
-          "name": "Dobson",
+          "name": "Timothy Weah",
           "side": "home",
           "pos": "",
-          "xi": "Both",
+          "xi": "FootyMetrics",
           "opp": "",
           "opp_mult": "1.0x",
           "stats": {
-            "Fouls": {
-              "avg": 0.99,
-              "p1": 56.7,
-              "p2": 25.8,
-              "p3": 10.6
+            "Shots": {
+              "avg": 1.39,
+              "p1": 67.2,
+              "p2": 37.5,
+              "p3": 18.7
             }
           }
+        }
+      ]
+    },
+    {
+      "match": "Monaco vs Nice",
+      "team_season": {
+        "home": {
+          "n": 10,
+          "for": {
+            "sh": 15.3,
+            "foulsC": 11.3,
+            "foulsD": 11.2,
+            "tackles": 17.2,
+            "cards": 1.7,
+            "possession": 57.7
+          },
+          "against": {
+            "sh": 7.9,
+            "foulsC": 11.2,
+            "foulsD": 11.3,
+            "tackles": 14.9,
+            "cards": 1.9
+          }
         },
+        "away": {
+          "n": 6,
+          "for": {
+            "sh": 12.67,
+            "foulsC": 9.83,
+            "foulsD": 9.33,
+            "tackles": 15.0,
+            "cards": 2.67,
+            "possession": 53.17
+          },
+          "against": {
+            "sh": 13.17,
+            "foulsC": 9.33,
+            "foulsD": 9.83,
+            "tackles": 14.5,
+            "cards": 1.83
+          }
+        }
+      },
+      "league": "Ligue 1",
+      "ref": "TBD",
+      "ref_avg": "N/A",
+      "ref_mult": "1.0x",
+      "totals": {
+        "home": {
+          "Shots": 1.1,
+          "Fouls": 0,
+          "Fouls Won": 0,
+          "Tackles": 0,
+          "Cards": 0
+        },
+        "away": {
+          "Shots": 0,
+          "Fouls": 0,
+          "Fouls Won": 0,
+          "Tackles": 0,
+          "Cards": 0
+        }
+      },
+      "players": [
         {
-          "name": "Worrall",
+          "name": "Djibril Coulibaly",
           "side": "home",
           "pos": "",
-          "xi": "Both",
+          "xi": "FootyMetrics",
           "opp": "",
           "opp_mult": "1.0x",
           "stats": {
-            "Tackles": {
-              "avg": 0.92,
-              "p1": 54.2,
-              "p2": 23.1,
-              "p3": 9.2
+            "Shots": {
+              "avg": 1.11,
+              "p1": 60.2,
+              "p2": 29.5,
+              "p3": 13.1
             }
           }
         }
